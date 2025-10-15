@@ -14,6 +14,9 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+---
+
 # Movie Search React App
 
 A modern movie search application built with **React** and **Vite**. This project demonstrates my skills in React, API integration, state management, component design, and responsive UI using Tailwind CSS.
@@ -42,3 +45,56 @@ A modern movie search application built with **React** and **Vite**. This projec
    ```sh
    git clone https://github.com/yourusername/movie-search-react-app.git
    cd movie-search-react-app
+   ```
+
+2. **Install dependencies:**
+   ```sh
+   npm install
+   ```
+
+3. **Set up environment variables:**
+   - Copy `.env.local.example` to `.env.local` and add your TMDB API key:
+     ```
+     VITE_TMDB_API_KEY=your_tmdb_api_key_here
+     ```
+
+4. **Run the development server:**
+   ```sh
+   npm run dev
+   ```
+
+5. **Build for production:**
+   ```sh
+   npm run build
+   ```
+
+## Project Structure
+
+- `src/components/` – Reusable React components (MovieCard, Search, Spinner)
+- `src/assets/` – Static assets
+- `src/App.jsx` – Main app logic
+- `src/main.jsx` – Entry point
+- `src/index.css` – Tailwind and global styles
+
+## Example Bullet Points
+
+- This project demonstrates:
+  - API integration and data fetching in React
+  - Debounced search input for better UX
+  - Component-driven development and state management
+  - Styling with Tailwind CSS
+  - Fast development workflow with Vite
+
+## What I Learned
+
+- Efficient API data fetching and error handling in React
+- Debouncing user input for better UX
+- Component-driven development and state management
+- Styling with Tailwind CSS and custom utility classes
+- Using Vite for fast development and builds
+
+## Contact
+
+If you’d like to discuss this project or opportunities, feel free to reach out via [LinkedIn](https://www.linkedin.com/in/tinesh-narendra-shah/) or email me at [tineshshah87@gmail.com](mailto:tineshshah87@gmail.com).
+
+---
